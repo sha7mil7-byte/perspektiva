@@ -328,5 +328,9 @@
   new IntersectionObserver(([e]) => { inForm = e.isIntersecting; live(); }, { rootMargin: '-30% 0px -30% 0px' }).observe($('.calc-left'));
   new IntersectionObserver(([e]) => { inBill = e.isIntersecting; live(); }, { rootMargin: '0px 0px -140px 0px' }).observe($('.sum'));
 
+  // первый экран уже на месте: заранее берём остальные большие фото, чтобы при быстрой прокрутке не было пустот
+  const early = () => $$('.cmp img, .sol-bg img, .lens img, .serv img').forEach((i) => { i.loading = 'eager'; });
+  if (document.readyState === 'complete') early(); else addEventListener('load', early);
+
   fields(); update(); goods(); preview();
 })();

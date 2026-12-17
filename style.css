@@ -252,6 +252,7 @@ form{display:grid;gap:18px;padding:clamp(22px,2.6vw,38px);background:#fff;color:
 @supports not (animation-timeline:view()){:root:not(.js) .lens{--rad:20%}}
 
 /* ===== планшет и телефон ===== */
+.head nav a{white-space:nowrap}@media(max-width:1320px){.tel{display:none}}
 @media(max-width:1180px){.head nav a{padding:10px 8px;font-size:15px}.tel{display:none}}
 @media(max-width:980px){.head nav{position:absolute;left:0;right:0;top:72px;flex-direction:column;padding:12px;background:#fff;border-radius:16px;box-shadow:0 18px 50px rgb(8 34 74/.28);visibility:hidden;opacity:0;transform:translateY(-10px);transition:.2s}.head nav a{font-size:20px;padding:13px 14px}.head:has(#m:checked) nav{visibility:visible;opacity:1;transform:none}.burger{display:block}.logo{margin-right:auto}.calc-grid,.ask-grid{grid-template-columns:minmax(0,1fr)}.calc-right{position:static}.steps ol{grid-template-columns:repeat(2,1fr)}.steps ol li{min-height:170px}.serv ul{grid-template-columns:repeat(2,1fr)}.serv li{min-height:52vw}}
 /* вертикальный экран: своя раскадровка */
